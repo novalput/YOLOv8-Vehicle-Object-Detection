@@ -24,19 +24,19 @@ Activate the virtual environment based on your operating system:
 
 ### "Windows (CMD)"
 
-    ```
-    venv\Scripts\activate
-    ```
+```cmd
+venv\Scripts\activate
+```
 
 ### "Linux / macOS (Bash)"
 
-    ```
-    source venv/bin/activate
-    ```
+```bash
+source venv/bin/activate
+```
 
 - Install the dependecies
 ```
-pip install -r "requirements.txt"'
+pip install -r "requirements.txt"
 ```
 
 - Setting the Directory.
