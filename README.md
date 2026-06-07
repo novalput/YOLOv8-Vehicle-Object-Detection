@@ -5,7 +5,7 @@ Vehicle Object Detection and Automatic Tracking System Using YOLOv8 and DeepSORT
 
 - Clone the repository
 ```
-git clone https://github.com/
+git clone https://github.com/novalput/YOLOv8-Vehicle-Object-Detection.git
 ```
 
 - Goto the cloned folder.
