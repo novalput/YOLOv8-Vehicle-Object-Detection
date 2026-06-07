@@ -22,15 +22,15 @@ python -m venv venv
 
 Activate the virtual environment based on your operating system:
 
-=== "Windows (CMD)"
+### "Windows (CMD)"
 
-    ```cmd
+    ```
     venv\Scripts\activate
     ```
 
-=== "Linux / macOS (Bash)"
+### "Linux / macOS (Bash)"
 
-    ```bash
+    ```
     source venv/bin/activate
     ```
 
@@ -42,7 +42,6 @@ pip install -r "requirements.txt"'
 - Setting the Directory.
 ```
 cd ultralytics/yolo/v8/detect
-
 ```
 - Downloading the DeepSORT Files From The Google Drive 
 ```
