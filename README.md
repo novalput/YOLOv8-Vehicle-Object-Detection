@@ -18,6 +18,22 @@ cd YOLOv8-DeepSORT-Object-Tracking
 python -m venv venv
 ```
 
+## Activation
+
+Activate the virtual environment based on your operating system:
+
+=== "Windows (CMD)"
+
+    ```cmd
+    venv\Scripts\activate
+    ```
+
+=== "Linux / macOS (Bash)"
+
+    ```bash
+    source venv/bin/activate
+    ```
+
 - Install the dependecies
 ```
 pip install -r "requirements.txt"'
@@ -52,7 +68,6 @@ python predict.py model=yolov8l.pt source="test3.mp4" show=True
 ![](./figure/figure1.png)
 
 #### Vehicles Detection, Tracking and Counting
-
 ![](./figure/figure3.png)
 
 ### Watch the Complete Step by Step Explanation
